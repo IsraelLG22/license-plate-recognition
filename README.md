@@ -59,8 +59,12 @@ The system operates in three main stages:
 ```
 
 ## Limitations & Future Work
-Since this pipeline relies on classic computer vision (global binarization and fixed proportion heuristics), it is highly sensitive to variations in lighting, shadows, and extreme angles.
-**Future improvements:**
- -Replace the heuristic-based plate localization with a Deep Learning object detection model (e.g., YOLOv8 or Haar Cascades) for robust detection in uncontrolled environments.
- -Implement adaptive local thresholding to better handle shadows and reflections on the bumper.
+Since this pipeline relies on classic computer vision (global binarization and fixed proportion heuristics), it is highly sensitive to variations in lighting, shadows, and extreme angles.  
+
+**Future improvements:**  
+
+ -Replace the heuristic-based plate localization with a Deep Learning object detection model (e.g., YOLOv8 or Haar Cascades) for robust detection in uncontrolled environments.  
+ 
+ -Implement adaptive local thresholding to better handle shadows and reflections on the bumper.  
+ 
  -Expand the 20x20 dataset with augmented images (rotations, blur) to improve the SVM's OCR accuracy.
